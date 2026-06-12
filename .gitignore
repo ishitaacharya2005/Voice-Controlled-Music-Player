@@ -1,0 +1,30 @@
+# Environment variables (secrets - DO NOT commit!)
+.env
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local music files (optional)
+# local_music/
+
+# Spotify cache
+.cache
+.cache-*
